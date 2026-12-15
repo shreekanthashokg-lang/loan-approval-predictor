@@ -178,7 +178,7 @@ Groups applicants into risk segments based on credit profiles.
 
 ---
 
-## 4️⃣ Model Development
+## 4️⃣ MODEL DEVELOPMENT
 
 Multiple machine learning algorithms were tested and compared.
 
@@ -187,7 +187,7 @@ Multiple machine learning algorithms were tested and compared.
 - Highly interpretable
 - Fast training time
 
-### Random Forest Classifier
+### RANDOM FOREST CLASSIFIER
 - Ensemble learning method
 - Handles feature interactions effectively
 - Reduces overfitting
