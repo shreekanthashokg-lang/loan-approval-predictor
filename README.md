@@ -41,7 +41,7 @@ CreditWise addresses these challenges by applying predictive analytics and machi
 
 ---
 
-# 📂 Project Structure
+# 📂 COMPLETE PROJECT STRUCTURE
 
 ### Documentation
 **/docs/CreditWise_Loan_System.pdf**
