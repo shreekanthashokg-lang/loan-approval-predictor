@@ -129,7 +129,7 @@ The raw dataset underwent extensive preprocessing to improve model quality.
 
 COMPREHENSIVE ANALYSIS WAS CONDUCTED TO UNDERSTAND CUSTOMER TRENDS AND APPROVAL PATTERNS.
 
-### Key Analysis Performed
+### PERFORMANCE OF KEY ANALYSIS INSIGHTS
 - Loan approval distribution
 - Credit score analysis
 - Income distribution
