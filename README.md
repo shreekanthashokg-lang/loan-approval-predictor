@@ -125,7 +125,7 @@ The raw dataset underwent extensive preprocessing to improve model quality.
 
 ---
 
-## 2️⃣ Exploratory Data Analysis (EDA)
+## 2️⃣ EXPLORATORY DATA ANALYSIS (EDA)
 
 COMPREHENSIVE ANALYSIS WAS CONDUCTED TO UNDERSTAND CUSTOMER TRENDS AND APPROVAL PATTERNS.
 
