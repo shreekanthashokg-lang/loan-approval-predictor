@@ -138,7 +138,7 @@ COMPREHENSIVE ANALYSIS WAS CONDUCTED TO UNDERSTAND CUSTOMER TRENDS AND APPROVAL 
 - Loan amount distribution
 - Correlation analysis
 
-### Visualization Techniques
+### VISUALIZATION TECHNIQUES
 - Histograms
 - Count plots
 - Box plots
