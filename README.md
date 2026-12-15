@@ -240,7 +240,7 @@ Measures how effectively the model identifies qualified applicants.
 Balances precision and recall.
 
 ### ROC-AUC Score
-Measures classification performance across thresholds.
+MEASURRE THE CLASSIFICATION PERFORMANCE ACROSS THRESHOLDS.
 
 ### Confusion Matrix
 Provides detailed insight into:
