@@ -103,7 +103,7 @@ THE SYSTEM EVALUATES MULTIPLE ATTRIBUTES, INCLUDING :
 
 ## 1️⃣ Data Exploration and Cleaning
 
-The raw dataset underwent extensive preprocessing to improve model quality.
+THESE RAW DATASET UNDERWENT EXTENSIVE PREPROCESSING TO IMPROVE MODEL QUALITY. 
 
 ### Missing Value Treatment
 - Numerical columns filled using median values.
