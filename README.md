@@ -150,7 +150,7 @@ INSIGHTS OBTAINED FROM EDA GUIDED FEATURE SELECTION AND MODEL DEVELOPMENT.
 
 ---
 
-## 3️⃣ Feature Engineering
+## 3️⃣ FEATURE ENGINEERING
 
 Additional predictive variables were created to improve model performance.
 
