@@ -170,7 +170,7 @@ Measures lending risk based on collateral coverage.
 Loan-to-Collateral Ratio = Loan Amount / Collateral Value
 ```
 
-#### Income Stability Score
+#### INOCME STABILITY SCORE
 Combines salary consistency and employment duration.
 
 #### Credit Risk Category
