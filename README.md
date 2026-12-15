@@ -146,7 +146,7 @@ COMPREHENSIVE ANALYSIS WAS CONDUCTED TO UNDERSTAND CUSTOMER TRENDS AND APPROVAL 
 - Pair plots
 - Correlation matrices
 
-Insights obtained from EDA guided feature selection and model development.
+INSIGHTS OBTAINED FROM EDA GUIDED FEATURE SELECTION AND MODEL DEVELOPMENT. 
 
 ---
 
