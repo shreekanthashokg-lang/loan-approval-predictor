@@ -113,12 +113,12 @@ THESE RAW DATASET UNDERWENT EXTENSIVE PREPROCESSING TO IMPROVE MODEL QUALITY.
 - Boxplots and IQR methods used.
 - Extreme values evaluated and treated appropriately.
 
-### Data Validation
+### DATA VALIDATION
 - Duplicate record detection.
 - Data consistency checks.
 - Feature integrity validation.
 
-### Data Transformation
+### DATA TRANSFORMATION
 - Label Encoding
 - One-Hot Encoding
 - Data normalization and scaling
