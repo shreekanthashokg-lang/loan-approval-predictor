@@ -164,7 +164,7 @@ Debt-to-Income Ratio = Total Debt / Annual Income
 ```
 
 #### Loan-to-Collateral Ratio
-Measures lending risk based on collateral coverage.
+MEASURES LENDING RISK BASED ON COLLATERAL COVERAGE.
 
 ```
 Loan-to-Collateral Ratio = Loan Amount / Collateral Value
