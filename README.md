@@ -1,6 +1,6 @@
 # 🏦 CreditWise: Intelligent Loan Approval Prediction System
 
-## 📌 Project Overview
+## 📌 PROJECT OVERVIEW 
 
 **CreditWise** is an end-to-end Machine Learning-based Loan Approval Prediction System developed for **SecureTrust Bank** to automate and optimize the loan approval process. Traditional loan verification methods rely heavily on manual assessment, making them time-consuming, inconsistent, and susceptible to human bias. As the volume of loan applications increases, banks require a scalable and data-driven solution to support accurate lending decisions.
 
