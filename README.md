@@ -381,7 +381,7 @@ Loan officers can focus on complex and high-value cases.
 
 ---
 
-# ✅ Conclusion
+# ✅ CONCLUSION
 
 CreditWise demonstrates how Machine Learning can transform traditional banking operations by enabling intelligent, accurate, and scalable loan approval decisions. Through comprehensive data analysis, feature engineering, predictive modeling, and fairness evaluation, the system helps financial institutions reduce risk while improving customer satisfaction and operational efficiency.
 
