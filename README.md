@@ -46,7 +46,7 @@ CreditWise addresses these challenges by applying predictive analytics and machi
 ### COMPLETE DOCUMENTATION
 **/docs/CreditWise_Loan_System.pdf**
 
-Contains:
+CONTAINS:
 - Business requirements
 - Project objectives
 - Problem statement
